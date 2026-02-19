@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Spicy Heaven</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+  margin:0;
+  font-family: Arial;
+  background:#fdf6f0;
+}
+
+header{
+  background:url("rest.jpg") no-repeat center/cover;
+  height:400px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  font-size:40px;
+  font-weight:bold;
+}
+
+nav{
+  background:white;
+  padding:15px;
+  text-align:center;
+}
+
+nav a{
+  margin:15px;
+  text-decoration:none;
+  font-weight:bold;
+  color:black;
+}
+
+section{
+  padding:40px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.menu{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.item{
+  background:white;
+  width:250px;
+  border-radius:10px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+  overflow:hidden;
+  text-align:center;
+}
+
+.item img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.price{
+  color:#e67e22;
+  font-weight:bold;
+  padding-bottom:15px;
+}
+
+.team{
+  display:flex;
+  justify-content:center;
+  gap:50px;
+  text-align:center;
+}
+
+.member{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.member img{
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+/* GALLERY STYLE */
+.gallery{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.gallery img{
+  width:300px;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+footer{
+  background:#333;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Spicy Heaven
+</header>
+
+<nav>
+<a href="#veg">Veg</a>
+<a href="#nonveg">Non-Veg</a>
+<a href="#dessert">Desserts</a>
+<a href="#collab">Anime Collab</a>
+<a href="#bread">Bread</a>
+<a href="#gallery">Gallery</a>
+<a href="#team">Developers</a>
+</nav>
+
+<!-- VEG SECTION -->
+<section id="veg">
+<h2>🥦 Veg Specials</h2>
+<div class="menu">
+<!-- Veg items remain same -->
+<div class="item"> <img src="paneer.jpg"> <h3>Paneer Tikka</h3> <p class="price">₹320</p> </div> <div class="item"> <img src="spaneer.jpg"> <h3>Shahi Paneer</h3> <p class="price">₹350</p> </div> <div class="item"> <img src="aloo.jpg"> <h3>Aloo Gobi</h3> <p class="price">₹220</p> </div> <div class="item"> <img src="salad.jpg"> <h3>Fresh Salad</h3> <p class="price">₹150</p> </div> <div class="item"> <img src="thali.jpg"> <h3>Special Thali</h3> <p class="price">₹450</p>
+</div>
+</section>
+
+<!-- NON VEG -->
+<section id="nonveg">
+<h2>🍗 Non-Veg Specials</h2>
+<div class="menu">
+<!-- Non-Veg items remain same -->
+<div class="item"> <img src="chicken.jpg"> <h3>Chicken Tikka</h3> <p class="price">₹380</p> </div> <div class="item"> <img src="bchicken.jpg"> <h3>Butter Chicken</h3> <p class="price">₹420</p> </div> <div class="item"> <img src="omlet.jpg"> <h3>Omelette</h3> <p class="price">₹120</p> </div> <div class="item"> <img src="fish.jpg"> <h3>Fish Curry</h3> <p class="price">₹400</p> </div>
+</div>
+</section>
+
+<!-- DESSERT -->
+<section id="dessert">
+<h2>🍮 Desserts</h2>
+<div class="menu">
+<!-- Dessert items remain same -->
+<div class="item"> <img src="rasgulla.jpg"> <h3>Rasgulla</h3> <p class="price">₹100</p> </div> <div class="item"> <img src="rose.jpg"> <h3>Gulab Jamun</h3> <p class="price">₹120</p> </div> <div class="item"> <img src="kheer.jpg"> <h3>Kheer</h3> <p class="price">₹140</p> 
+</div>
+</section>
+
+<!-- ANIME COLLAB -->
+<section id="collab">
+<h2>🍥 Anime Collab Specials</h2>
+<div class="menu">
+<!-- Collab items remain same -->
+<div class="item"> <img src="ramen.jpg"> <h3>Naruto Ramen</h3> <p class="price">₹500</p> </div> <div class="item"> <img src="shushi.jpg"> <h3>Sushi</h3> <p class="price">₹600</p> </div> <div class="item"> <img src="rice ball.jpg"> <h3>Rice Balls</h3> <p class="price">₹250</p>
+</div>
+</section>
+
+<!-- BREAD SECTION -->
+<section id="bread">
+<h2>🍞 Types of Bread</h2>
+<div class="menu">
+<!-- Bread items remain same -->
+<div class="item"> <img src="roti.jpg"> <h3>Roti</h3> <p class="price">₹20</p> </div> <div class="item"> <img src="nan.jpg"> <h3>Naan</h3> <p class="price">₹40</p> </div> <div class="item"> <img src="bbread.jpg"> <h3>Brown Bread</h3> <p class="price">₹30</p>
+</div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery">
+<h2>📸 Our Restaurant Gallery</h2>
+<div class="gallery">
+
+<img src="in.jpg" alt="Restaurant View 1">
+<img src="out.jpg" alt="Restaurant View 2">
+<img src="one piece.jpg" alt="Restaurant View 3">
+<img src="naruto1.jpg" alt="Restaurant View 4">
+
+</div>
+</section>
+
+<!-- DEVELOPERS -->
+<section id="team">
+<h2>👨‍💻 Developers Team</h2>
+<div class="team">
+
+<div class="member">
+<img src="ritesh.jpg">
+<h3>Ritesh Vasave</h3>
+<p>Frontend Developer</p>
+</div>
+
+<div class="member">
+<img src="yash.jpg">
+<h3>Yash Vasave</h3>
+<p>Backend Developer</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Spicy Heaven | Designed by Ritesh & Yash
+</footer>
+
+</body>
+</html>
